@@ -27,7 +27,7 @@ class StudySessionCard extends StatelessWidget {
     final colors = theme.colorScheme;
     final phase = run.phase;
     final status = switch (phase) {
-      TimerPhase.working => run.isCountingUp ? l10n.freeStudy : l10n.studyLabel,
+      TimerPhase.working => null,
       TimerPhase.paused => l10n.paused,
       TimerPhase.readyForBreak => l10n.studySaved,
       TimerPhase.onBreak => l10n.breakLabel,
@@ -37,12 +37,13 @@ class StudySessionCard extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         Text(lessonName, style: theme.textTheme.titleMedium),
-        Text(
-          status,
-          style: theme.textTheme.bodySmall?.copyWith(
-            color: colors.onSurfaceVariant,
+        if (status != null)
+          Text(
+            status,
+            style: theme.textTheme.bodySmall?.copyWith(
+              color: colors.onSurfaceVariant,
+            ),
           ),
-        ),
       ],
     );
     final clock = DigitalTime(
