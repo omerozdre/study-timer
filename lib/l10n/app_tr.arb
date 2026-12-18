@@ -1,0 +1,104 @@
+{
+  "@@locale": "tr",
+  "appName": "Ders Sayacı",
+  "homeTab": "Ana sayfa",
+  "historyTab": "Geçmiş",
+  "selectHistoryDate": "Tarih seç",
+  "previousWeek": "Önceki hafta",
+  "nextWeek": "Sonraki hafta",
+  "emptyHistoryDay": "Bu gün için çalışma kaydı yok.",
+  "settingsTab": "Ayarlar",
+  "startupError": "Çalışma kayıtları açılamadı.",
+  "retry": "Tekrar dene",
+  "cancel": "Vazgeç",
+  "save": "Kaydet",
+  "minuteLabel": "Dakika",
+  "todayStudyTime": "Bugünkü çalışma süren",
+  "todayLessons": "Bugünkü dersler",
+  "startStudy": "Çalışmaya başla",
+  "myLessons": "Derslerim",
+  "emptyToday": "Bugün için henüz çalışma kaydın yok.",
+  "emptyLessons": "Henüz ders eklemedin.",
+  "archived": "Arşivde",
+  "edit": "Düzenle",
+  "removeFromList": "Listeden kaldır",
+  "removeLesson": "Dersi listeden kaldır",
+  "removeLessonConfirmation": "Ders, ders listelerinden kaldırılacak. Geçmiş çalışma kayıtları korunacak.",
+  "lessonRemoveFailed": "Ders listeden kaldırılamadı. Lütfen tekrar dene.",
+  "addLesson": "Ders ekle",
+  "lessonSaveFailed": "Ders kaydedilemedi.",
+  "editLesson": "Dersi düzenle",
+  "lessonName": "Ders adı",
+  "lessonNameHint": "Örn: Matematik, Fizik...",
+  "lessonNameRequired": "Bir ders adı yaz.",
+  "emptyHistory": "İlk çalışma oturumunu kaydettiğinde burada görünecek.",
+  "dayDetails": "Gün ayrıntısı",
+  "totalWork": "Toplam çalışma",
+  "byLesson": "Derslere göre",
+  "sessions": "Oturumlar",
+  "defaultStudyTime": "Varsayılan çalışma",
+  "defaultBreakTime": "Varsayılan mola",
+  "timerNotifications": "Sayaç bildirimleri",
+  "timerNotificationsDescription": "Çalışma ve mola bittiğinde haber ver",
+  "newSession": "Yeni oturum",
+  "chooseLesson": "Neye çalışacaksın?",
+  "freeStudy": "Serbest çalışma",
+  "addOptionalDuration": "Süre ekle (isteğe bağlı)",
+  "removeDuration": "Süreyi kaldır",
+  "studyLabel": "Çalışma",
+  "studyDuration": "Çalışma süresi",
+  "breakLabel": "Mola",
+  "breakDuration": "Mola süresi",
+  "paused": "Duraklatıldı",
+  "studySaved": "Çalışma kaydedildi",
+  "resumeTimer": "Devam et",
+  "pauseTimer": "Duraklat",
+  "finishAndSave": "Bitir ve kaydet",
+  "startBreak": "Molaya başla",
+  "skipBreak": "Molayı atla",
+  "endBreak": "Molayı bitir",
+  "notificationPermissionDenied": "Bildirim izni verilmedi. Telefon ayarlarından açabilirsin.",
+  "notificationSchedulingFailed": "Telefon bildirimi planlayamadı. Sayaç çalışmaya devam ediyor.",
+  "timerOperationFailed": "İşlem tamamlanamadı. Lütfen tekrar dene.",
+  "breakCompleteNotificationTitle": "Mola bitti",
+  "studyCompleteNotificationTitle": "Çalışma tamamlandı",
+  "breakCompleteNotificationBody": "Hazır olduğunda yeni bir oturum başlat.",
+  "studyCompleteNotificationBody": "Biraz dinlenme zamanı.",
+  "timerNotificationChannelName": "Çalışma ve mola",
+  "timerNotificationChannelDescription": "Sayaç bittiğinde haber verir.",
+  "minuteRangeError": "1–{max} arası bir dakika gir.",
+  "@minuteRangeError": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "minutesShort": "{minutes} dk",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "totalDuration": "Toplam {duration}",
+  "@totalDuration": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionTimeRange": "{start} – {end}",
+  "@sessionTimeRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  }
+}
