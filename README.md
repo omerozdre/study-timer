@@ -1,17 +1,30 @@
-# study_timer
+# Ders Sayacı
 
-A new Flutter project.
+Ders Sayacı, çalışma sürelerini derslere göre takip etmek için geliştirilmiş çevrimdışı bir Flutter uygulamasıdır. Oturum kayıtları ve ayarlar cihazda saklanır.
 
-## Getting Started
+## Özellikler
 
-This project is a starting point for a Flutter application.
+- Bir ders seçip serbest çalışmaya başla veya çalışma ve mola sürelerini belirle. Sayacı duraklatabilir, devam ettirebilir ve oturumu kaydedebilirsin.
+- Ana sayfada bugünkü toplam çalışma süreni ve derslere göre süreleri gör. Geçmiş ekranında takvimden bir gün seçip o günün oturumlarına bak.
+- Ders ekle, adını düzenle veya listeden kaldır. Listeden kaldırılan dersin çalışma kayıtları Geçmiş ekranında kalır.
+- Çalışma ve mola için varsayılan süreleri ayarla. İstersen süre bitişlerinde bildirim al.
 
-A few resources to get you started if this is your first Flutter project:
+## Kurulum
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Flutter SDK’sı (Dart SDK kısıtı `^3.12.2`) ve bir Android emülatörü veya bağlı Android cihaz gerekir. Komutları proje klasöründe çalıştır.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```sh
+flutter pub get
+flutter gen-l10n
+flutter run
+```
+
+## Proje yapısı
+
+Uygulama, özellik bazlı klasörleme ve MVVM mimarisi kullanır. Ekran durumu Provider ve ChangeNotifier ile yönetilir.
+
+- `lib/features/` ana sayfa, ders yönetimi, sayaç, geçmiş ve ayarlar gibi özellikleri içerir.
+- `lib/core/` ortak widget’ları, koyu temayı, bildirim altyapısını ve veritabanı kurulumunu içerir.
+- `lib/l10n/app_tr.arb` arayüzdeki Türkçe metinleri içerir.
+
+Dersler, çalışma oturumları ve aktif sayaç SQLite’ta, kullanıcı tercihleri SharedPreferences’ta saklanır.
